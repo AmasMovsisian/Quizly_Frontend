@@ -3,45 +3,121 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quizly-Privacy Policy</title>
+
+    <title>Quizly - Legal Notice</title>
+
     <link rel="stylesheet" href="../styles.css" />
     <link rel="stylesheet" href="../shared/css/variables.css" />
     <link rel="stylesheet" href="../shared/css/standart.css" />
     <link rel="stylesheet" href="../shared/css/fonts.css" />
     <link rel="stylesheet" href="../shared/css/policy.css" />
-    <link
-      rel="icon"
-      href="../assets/icons/robot_default.png"
-      type="image/x-icon"
-    />
+
+    <link rel="icon" href="../assets/icons/robot_default.png" />
+
     <script src="../shared/js/header.js"></script>
     <script src="../shared/js/template.js"></script>
     <script src="../shared/js/helper.js"></script>
+
+    <style>
+      html,
+      body {
+        overflow-x: hidden;
+        max-width: 100%;
+      }
+
+      .background-wave,
+      .background-wave img {
+        max-width: 100%;
+        overflow: hidden;
+      }
+
+      .main-privacy {
+        padding-top: 160px;
+        padding-bottom: 100px;
+        max-width: 100%;
+        overflow-x: hidden;
+      }
+    </style>
   </head>
+
   <body onload="initHeader()" class="pos_rel">
     <section>
       <div class="background-wave">
-        <img src="/assets/icons/wave.png" alt="a background wave image" />
+        <img src="/assets/icons/wave.png" alt="background wave" />
       </div>
     </section>
+
     <header>
       <div id="header" class="z_5"></div>
     </header>
 
     <main class="main-privacy">
       <div class="p48">
-        <h2>Subtitle</h2>
+        <h2>Legal Notice</h2>
+
+        <h2>Responsible Person</h2>
+
         <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste ea
-          placeat illo omnis, atque temporibus nostrum quia! Impedit, aliquid.
-          Placeat impedit neque quod quasi eos fuga ipsa fugit odit voluptatem?
+          Amas Movsisyan<br />
+          Wilhelmstraße 79<br />
+          5939 Holzwickede<br />
+          Germany
+        </p>
+
+        <h2>Contact</h2>
+
+        <p>Email: amas2017@icloud.com</p>
+
+        <h2>Project Information</h2>
+
+        <p>
+          Quizly is a private educational project created for learning and
+          demonstration purposes.
+        </p>
+
+        <p>
+          The frontend was provided by Developer Akademie. The complete backend
+          was independently developed by Amas Movsisyan.
+        </p>
+
+        <h2>Technologies</h2>
+
+        <p>
+          The backend uses Django REST Framework together with Whisper AI,
+          Google Gemini API, FFmpeg and yt-dlp for AI quiz generation and media
+          processing.
+        </p>
+
+        <h2>Disclaimer</h2>
+
+        <p>
+          Quizly is provided without guarantee regarding availability, accuracy
+          or completeness. AI-generated content may contain errors.
+        </p>
+
+        <p>
+          The developer assumes no liability for damages, losses or consequences
+          caused by using this application.
+        </p>
+
+        <h2>Copyright</h2>
+
+        <p>
+          © 2026 Amas Movsisyan. All original backend code, API implementation,
+          database structure and system architecture were developed by Amas
+          Movsisyan.
+        </p>
+
+        <p>
+          Third-party technologies remain the property of their respective
+          owners.
         </p>
       </div>
     </main>
 
     <footer class="footer z-6 pos_abs">
-      <a href="./legalnotice.html" class="cu_po">Legal notice</a>
-      <a href="./privacy.html" class="cu_po">Privacy policy</a>
+      <a href="./legalnotice.html">Legal notice</a>
+      <a href="./privacy.html">Privacy policy</a>
     </footer>
   </body>
 </html>
